@@ -1,31 +1,31 @@
 {
   "jogo": "NBOV",
-  "versao": "0.0.6-rc15",
-  "gerado_em": "2026-12-26T15:05:01+00:00",
+  "versao": "0.0.6-rc16",
+  "gerado_em": "2026-12-26T18:59:25+00:00",
   "executavel": "NBOV.exe",
-  "base_url": "https://github.com/CaioTito/nbov-releases/releases/download/v0.0.6-rc15/",
+  "base_url": "https://github.com/CaioTito/nbov-releases/releases/download/v0.0.6-rc16/",
   "arquivos": [
     {
       "caminho": "NBOV.console.exe",
-      "tamanho": 149705,
-      "sha256": "4a26f053e8584f00bd60b46d7ddab1a76cca60db31510de60f76506973f8fced"
+      "tamanho": 144896,
+      "sha256": "95962e0836e2d024f91618c0fcfc807d4453a56ebb84a42997668f2d254200d5"
     },
     {
       "caminho": "NBOV.exe",
-      "tamanho": 98524160,
-      "sha256": "24c3996e34af52a1900f5f63df211a683ca3077439b2265ec42c48d2950f7082",
+      "tamanho": 98394624,
+      "sha256": "a7ca406f493a1c4f598f50bd13dc210f1e24222e107942075dabec745823fcba",
       "compactado": {
         "caminho": "NBOV.exe.gcpf",
-        "tamanho": 33836844
+        "tamanho": 33887808
       }
     },
     {
       "caminho": "NBOV.pck",
-      "tamanho": 360688112,
-      "sha256": "5987eafe72487f88d625c99298d8cdbf4fc2f9e7b18e89a720927d391587b75e",
+      "tamanho": 360804636,
+      "sha256": "d379119753002eb300ca90380f10b77566292a9df003eb736d6b56501cb68131",
       "compactado": {
         "caminho": "NBOV.pck.gcpf",
-        "tamanho": 235577480
+        "tamanho": 241586567
       }
     }
   ]
