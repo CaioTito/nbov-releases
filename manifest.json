@@ -1,9 +1,9 @@
 {
   "jogo": "NBOV",
-  "versao": "0.0.6-rc17",
-  "gerado_em": "2026-12-27T17:11:26+00:00",
+  "versao": "0.0.6-rc18",
+  "gerado_em": "2026-12-31T20:04:53+00:00",
   "executavel": "NBOV.exe",
-  "base_url": "https://github.com/CaioTito/nbov-releases/releases/download/v0.0.6-rc17/",
+  "base_url": "https://github.com/CaioTito/nbov-releases/releases/download/v0.0.6-rc18/",
   "arquivos": [
     {
       "caminho": "NBOV.console.exe",
@@ -21,11 +21,11 @@
     },
     {
       "caminho": "NBOV.pck",
-      "tamanho": 360426636,
-      "sha256": "20b6565934d46160b1d42b069a94945c19fa0bfc637aa3a08edc8116634050e3",
+      "tamanho": 360425228,
+      "sha256": "39e44ab33e2ceafafcaf37316025bffb19becb3fcfcd0cfa9b9a8f6379f531a0",
       "compactado": {
         "caminho": "NBOV.pck.gcpf",
-        "tamanho": 241217103
+        "tamanho": 241215116
       }
     }
   ]
